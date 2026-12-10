@@ -3,7 +3,7 @@
  "package": "PyMySQLLock",
  "version": "1.0.0",
  "title": "مكتبة pymysqllock للغة APL",
- "description": "مكتبة PyMySQLLock للغة APL. كلمات عربية للغة APL تلف حزمة PyMySQLLock.",
+ "description": "أقفال موزّعة عبر MySQL بأسماء عربية: الحجز والتجديد والتحرير.",
  "entry": "pymysqllock_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
